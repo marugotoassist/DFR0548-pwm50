@@ -5,7 +5,8 @@ DFRobot micro:Driver(DFR0548)用の MakeCode スケッチ雛形。
 拡張機能として導入済み。
 
 **PWM 周波数は既定の 50Hz**(DFRobot オリジナルと同じ)。
-1526Hz(PCA9685 上限)版は [DFR0548-pwm1526](https://github.com/marugotoassist/DFR0548-pwm1526) を参照。
+1526Hz(PCA9685 上限)版は [DFR0548-pwm1526](https://github.com/marugotoassist/DFR0548-pwm1526)、
+1526Hz+起動ブースト+最低速度補正版は [DFR0548-pwm1526-kick](https://github.com/marugotoassist/DFR0548-pwm1526-kick) を参照。
 
 > このページを開く [https://marugotoassist.github.io/DFR0548-pwm50/](https://marugotoassist.github.io/DFR0548-pwm50/)
 
